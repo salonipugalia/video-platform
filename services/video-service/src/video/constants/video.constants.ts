@@ -1,0 +1,7 @@
+export enum VideoStatus {
+  UPLOADED = 'UPLOADED',
+  UPLOADING = 'UPLOADING',
+  PROCESSING = 'PROCESSING',
+  READY = 'READY',
+  FAILED = 'FAILED',
+}
